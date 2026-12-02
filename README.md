@@ -1,9 +1,9 @@
-# Task Manager — P04 / V0.1
+# Task Manager — P04 / V1.0
 
 Gestión personal de tareas con Flutter, Dart, GetX y SharedPreferences. Aplicación sin cuenta, backend ni API de pago.
 
 ## Estado
-Candidato inicial de código fuente, no compilado. Repositorio público creado el 02/12/2026; importación a rama feat/p04-v0.1. El entorno de ChatGPT no dispone del SDK de Flutter ni Dart. No se afirma que las pruebas hayan pasado ni que exista una demo publicada.
+V1.0 publicada en Vercel el 02/12/2026. [Demo web](https://task-manager-eosin-six.vercel.app). Flutter 3.35.5 compiló correctamente el candidato V0.1; HTML y recursos del motor comprobados por HTTP. La aceptación es de compilación y disponibilidad, no de interacción real en navegador. Pruebas unitarias, análisis estático completo, lockfile y verificación Android/iOS quedan pendientes de mantenimiento.
 
 ## Ejecutar
 Con Flutter estable instalado, desde la raíz:
@@ -28,4 +28,4 @@ El directorio web está incluido. Para generar plataformas nativas, utilizar `fl
 ## Alcance
 CRUD, tres estados, categorías, prioridad, fecha límite, búsqueda, filtros, estadísticas y persistencia. La app comienza vacía. El almacenamiento es específico del dispositivo/navegador; no sincroniza entre equipos. Interfaz responsive candidata, pendiente de comprobación visual.
 
-Repositorio: https://github.com/josuegarcia1/task-manager. Licencia MIT. No modificar P00–P03 ni el CV.
+Repositorio: https://github.com/josuegarcia1/task-manager. Licencia MIT. 
